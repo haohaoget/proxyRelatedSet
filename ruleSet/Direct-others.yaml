@@ -1,0 +1,30 @@
+# NAME: Direct-others
+# AUTHOR: haohaoget
+# REPO: https://github.com/haohaoget/Sub2Addressapi
+# UPDATED: 2024-06-05 09:25:10
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 0
+# TOTAL: 4
+payload:
+  - DOMAIN-KEYWORD,tailscale
+  - DOMAIN-SUFFIX,services.googleapis.cn
+  - DOMAIN-SUFFIX,googleapis.cn
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+  - DOMAIN-SUFFIX,clarivate.com.cn
+  - DOMAIN-SUFFIX,clarivate.com
+  - DOMAIN-SUFFIX,clarivate.net
+  - DOMAIN-SUFFIX,clarivate.cn
+  - DOMAIN-SUFFIX,webofknowledge.com
+  - DOMAIN-SUFFIX,webofscience.com
+  - DOMAIN-SUFFIX,sciencedirect.com
+  - DOMAIN-SUFFIX,bincloud.top
+  - DOMAIN-SUFFIX,service.signalr.net
+  - DOMAIN-SUFFIX,dcg.microsoft.com
+  # - DOMAIN-SUFFIX,mobile.events.data.microsoft.com
+  - DOMAIN-SUFFIX,onepetro.org
+  - DOMAIN-SUFFIX,istoreos.com
+  - DOMAIN-SUFFIX,connects.icu
+  - DOMAIN-SUFFIX,nextpt.net
+  - DOMAIN-SUFFIX,ipw.cn

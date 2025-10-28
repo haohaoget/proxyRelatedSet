@@ -1,0 +1,29 @@
+# NAME: Proxy-others
+# AUTHOR: haohaoget
+# REPO: https://github.com/haohaoget/Sub2Addressapi
+# UPDATED: 2024-06-05 09:25:10
+# DOMAIN: 0
+# DOMAIN-KEYWORD: 0
+# DOMAIN-SUFFIX: 7
+# IP-CIDR: 1
+# TOTAL: 8
+payload:
+  - DOMAIN-SUFFIX,editorialmanager.com
+  - DOMAIN-SUFFIX,metacubex.one
+  - DOMAIN-SUFFIX,ipinfo.io
+  - DOMAIN-SUFFIX,services.googleapis.cn
+  - DOMAIN-SUFFIX,annas-archive.org
+  - DOMAIN-SUFFIX,msftstatic.com  
+  - DOMAIN-SUFFIX,nelreports.net
+  - DOMAIN-SUFFIX,scottplot.net
+  - DOMAIN-SUFFIX,mius.uk
+  - DOMAIN-SUFFIX,imetyou.top
+  - DOMAIN-SUFFIX,plyr.io
+  - DOMAIN-SUFFIX,sagcoreedge.com
+  - DOMAIN-SUFFIX,strpst.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,tapioni.com
+  - DOMAIN-SUFFIX,mnaspm.com
+  - DOMAIN-SUFFIX,magsrv.com
+  - DOMAIN-SUFFIX,jable.tv
+  - IP-CIDR,13.94.47.0/24
